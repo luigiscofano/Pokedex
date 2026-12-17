@@ -69,4 +69,4 @@ Essas características estão documentadas como comportamento do exercício; nã
 - Classe principal não encontrada: compile antes e execute `java -cp build/classes Main` na raiz.
 - Acentos incorretos: compile com `-encoding UTF-8` e use terminal com suporte a UTF-8.
 
-[Detalhes da entidade](model/README.md) · [Fluxo de contribuição](../CONTRIBUTING.md) · [CI](../.github/README.md).
+[Detalhes da entidade](model/README.md) · [Fluxo de contribuição](../CONTRIBUTING.md) · [CI](../.github/AUTOMACAO.md).
