@@ -14,7 +14,7 @@ Os guias são organizados por objetivo. O README inicial apresenta o projeto; os
 | Alterar a interface ou uma regra | [Arquitetura](desenvolvimento/README.md) → [Código limpo](desenvolvimento/clean-code/README.md) → [Módulos JS](../web/js/README.md) → [Testes](../tests/README.md) |
 | Atualizar ou auditar os dados | [Origem e importação](dados/README.md) → [Esquema](../web/data/README.md) → [Fontes](FONTES.md) |
 | Estudar o exercício original | [Java](../src/README.md) → [Modelo](../src/model/README.md) → [Enumeração](../src/model/enums/README.md) |
-| Revisar e publicar uma entrega | [Contribuição](../CONTRIBUTING.md) → [CI](../.github/README.md) → [Publicação](publicacao/README.md) |
+| Revisar e publicar uma entrega | [Contribuição](../CONTRIBUTING.md) → [CI](../.github/AUTOMACAO.md) → [Publicação](publicacao/README.md) |
 | Resolver um erro | [Solução de problemas](solucao-de-problemas/README.md) |
 
 ## Guias de uso
@@ -56,7 +56,7 @@ Os guias são organizados por objetivo. O README inicial apresenta o projeto; os
 | --- | --- |
 | [Testes](../tests/README.md) | Suíte automatizada e cenários manuais por mudança |
 | [Registro de validação](VALIDACAO.md) | Evidências, versões e alcance das verificações |
-| [CI e revisão](../.github/README.md) | Jobs, limites e organização de branches/PRs |
+| [CI e revisão](../.github/AUTOMACAO.md) | Jobs, limites e organização de branches/PRs |
 | [Publicação](publicacao/README.md) | Build, hospedagem, conferência e recuperação |
 | [Solução de problemas](solucao-de-problemas/README.md) | Ambiente, imagens, favoritos, links e deploy |
 | [Contribuição](../CONTRIBUTING.md) | Preparação, escopo de branch, revisão e créditos |

@@ -264,7 +264,7 @@ O [manifesto](web/data/manifest.json) registra a revisão `e5b79b2e15d7c50735a94
 | `tests/` | Testes de domínio, dados e imagens | [Validação](tests/README.md) |
 | `src/` | Exercício Java original | [Java e POO](src/README.md) |
 | `docs/` | Guias por público e assunto | [Central da documentação](docs/README.md) |
-| `.github/` | CI e template de PR | [Automação e revisão](.github/README.md) |
+| `.github/` | CI e template de PR | [Automação e revisão](.github/AUTOMACAO.md) |
 
 ### Tecnologias e decisões
 
@@ -365,7 +365,7 @@ Comece pela [central de documentação](docs/README.md), que propõe caminhos de
 - **Quero desenvolver:** [arquitetura](docs/desenvolvimento/README.md), [tipos](docs/desenvolvimento/tipos/README.md), [módulos](web/js/README.md), [ferramentas](scripts/README.md) e [contribuição](CONTRIBUTING.md).
 - **Quero entender a base:** [dados e atualização](docs/dados/README.md), [esquema](web/data/README.md) e [fontes](docs/FONTES.md).
 - **Quero estudar Java:** [exercício original](src/README.md), [modelo](src/model/README.md) e [enumeração](src/model/enums/README.md).
-- **Quero revisar ou publicar:** [testes](tests/README.md), [CI](.github/README.md), [publicação](docs/publicacao/README.md) e [solução de problemas](docs/solucao-de-problemas/README.md).
+- **Quero revisar ou publicar:** [testes](tests/README.md), [CI](.github/AUTOMACAO.md), [publicação](docs/publicacao/README.md) e [solução de problemas](docs/solucao-de-problemas/README.md).
 
 
 </details>
